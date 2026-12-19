@@ -36,8 +36,6 @@ Computer Engineering student (batch 2024-2028) at VVP Engineering College. I'm b
 
 ## 📫 Get in touch
 
-- Email: your-email@gmail.com
-- LinkedIn: https://www.linkedin.com/in/your-linkedin-id
-- LeetCode: https://leetcode.com/u/your-leetcode-id
+You can reach me through the links on my GitHub profile.
 
 ---
