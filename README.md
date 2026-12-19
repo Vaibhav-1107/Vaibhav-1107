@@ -36,6 +36,6 @@ Computer Engineering student (batch 2024-2028) at VVP Engineering College. I'm b
 
 ## 📫 Get in touch
 
-You can reach me through the links on my GitHub profile.
+- Email: vaibhavkotecha1107@gmail.com
 
 ---
